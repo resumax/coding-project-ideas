@@ -4,7 +4,7 @@
 
 # Coding Project Ideas To Get Hired
 
-Hi, I'm **Erik Cupsa**, ex-Amazon engineer, CTO of Meuze, and the creator behind **SWErikCodes** (YouTube, TikTok, Instagram). I put this together from everything I've learned about what actually gets engineers hired: 81 portfolio-grade projects across 9 domains, each with the exact skills it proves and the references to start. A shipped project beats a claimed skill.
+Curated by the **ResuMax** team around what actually gets engineers hired: 81 portfolio-grade projects across 9 domains, each with the exact skills it proves and the references to start. A shipped project beats a claimed skill.
 
 **This is open source, and it's better with more brains on it.** Know a project that belongs here, or a sharper way to build one? Add your knowledge: open an [issue](../../issues/new) or send a pull request.
 
