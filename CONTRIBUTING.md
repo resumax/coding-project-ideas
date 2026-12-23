@@ -10,3 +10,16 @@ This is a hand-curated list maintained by **ResuMax** and open to anyone with kn
 Keep entries concrete and genuinely useful: signal over volume. Everything here is free and open source, and a star helps others find it.
 
 Built by [ResuMax](https://resumax.ai/?utm_source=github&utm_medium=repo&utm_campaign=coding-project-ideas), the AI career platform for software engineers.
+
+## Suggested entry format
+
+When proposing a project, include:
+
+- **Name** + one-line "What you build"
+- **Level** (`Beginner` / `Intermediate` / `Advanced` / `Pro`)
+- **2 reference links** (tutorials, docs, or walkthroughs) that help someone start
+- The **skills it proves** (in the description)
+
+Example row (for reference):
+
+`| **[Build Your Own grep](https://codingchallenges.fyi/challenges/challenge-grep)** | `Beginner` | Build a CLI that searches files for lines matching a pattern, supporting basic flags like `-r` and `-i`. | [Coding Challenges — Build Your Own grep](https://codingchallenges.fyi/challenges/challenge-grep) |  |`
